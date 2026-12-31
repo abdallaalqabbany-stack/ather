@@ -746,8 +746,8 @@ canvas{display:block;width:100%;height:100%}
       var a1 = Math.random() * Math.PI * 2, a2 = Math.random() * Math.PI * 2;
       var Rr = 0.62 + (Math.random() - 0.5) * 0.06, rr = 0.30 * Math.sqrt(Math.random());
       T[i * 3] = (Rr + rr * Math.cos(a2)) * Math.cos(a1);
-      T[i * 3 + 1] = rr * Math.sin(a2);
-      T[i * 3 + 2] = (Rr + rr * Math.cos(a2)) * Math.sin(a1);
+      T[i * 3 + 1] = (Rr + rr * Math.cos(a2)) * Math.sin(a1);
+      T[i * 3 + 2] = rr * Math.sin(a2);
       var gx = (Math.random() - 0.5) * 2.0, gz = (Math.random() - 0.5) * 2.0;
       var rr2 = Math.hypot(gx, gz);
       W[i * 3] = gx; W[i * 3 + 1] = Math.sin(rr2 * 4.2) * 0.26 * (1 - rr2 * 0.35) - 0.15; W[i * 3 + 2] = gz;
@@ -857,7 +857,7 @@ canvas{display:block;width:100%;height:100%}
 
     if (hasWebGL) {
       try { Blob(document.getElementById('glHero'), { subdiv: 4, scale: 1.0, fov: 0.8, amp: 0.20, freq: 1.7, dist: 4.4, yo: 0.30, rx: -0.1, ry: 0.5 }); } catch (e) { console.warn(e); }
-      try { Blob(document.getElementById('glMatter'), { subdiv: 4, scale: 1.0, fov: 0.78, amp: 0.22, freq: 1.6, dist: 4.0, rx: 0.15, ry: -0.6 }); } catch (e) { console.warn(e); }
+      try { Blob(document.getElementById('glMatter'), { subdiv: 4, scale: 0.86, fov: 0.78, amp: 0.22, freq: 1.6, dist: 4.2, rx: 0.15, ry: -0.6 }); } catch (e) { console.warn(e); }
       try { Points(document.getElementById('glPoints')); } catch (e) { console.warn(e); }
     }
 
